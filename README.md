@@ -385,6 +385,7 @@ Link | Descrição | Grátis |
 | [Velocity JS](http://velocityjs.org/) | É um mecanismo de animação com a mesma API do $ .animate () do jQuery. Funciona com e sem jQuery. | Sim | Yes | No |
 | [Vivus JS](https://maxwellito.github.io/vivus) | É uma classe JavaScript leve (sem dependências) que permite animar SVGs, dando-lhes a aparência de estarem desenhados. | Sim | Yes | No |
 | [Waypoints](http://imakewebthings.com/waypoints/) | É a maneira mais fácil de acionar uma função ao rolar para um elemento. | Sim | Yes | No |
+| [WebGPU storm clouds](https://github.com/anriku-ventures/webgpu-storm-clouds) | Biblioteca JavaScript que desenha nuvens e relâmpagos em um canvas com WebGPU. | Sim | Yes | No |
 | [You might not need jQuery](http://youmightnotneedjquery.com/) | O jQuery e seus primos são ótimos e, sem dúvida, use-os para facilitar o desenvolvimento de seu aplicativo. | Sim | Yes | No |
 
 **[⬆ Voltar para o indice](#indice)**
