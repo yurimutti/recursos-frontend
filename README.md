@@ -351,6 +351,7 @@ Link | Descrição | Grátis |
 | [Httpster](https://httpster.net/2020/apr/) | É um recurso de inspiração que mostra sites totalmente arrasadores feitos por pessoas de todo o mundo. | Sim | Yes | No |
 | [interfacely](https://www.instagram.com/interfacely/) | Os melhores designs de UI / UX do mundo com GUIAS! | Sim | Yes | No |
 | [Land-book](https://land-book.com) | Galeria de designs com os melhores e mais cuidadosos websites. Ajudamos os criativos a encontrar inspiração e motivação para fazer coisas radicais. | Sim | Yes | No |
+| [Refto Explore](https://refto.one/explore) | Galeria com curadoria de sites reais, para buscar referências de layout, cores e tipografia. Em inglês. | Sim | Yes | No |
 
 **[⬆ Voltar para o indice](#indice)**
 
